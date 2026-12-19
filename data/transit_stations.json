@@ -1,0 +1,298 @@
+{
+  "stations": [
+    {
+      "id": "TRA-2190",
+      "name": "Rinan",
+      "mode": "train",
+      "latitude": 24.37815,
+      "longitude": 120.65412
+    },
+    {
+      "id": "TRA-2200",
+      "name": "Dajia",
+      "mode": "train",
+      "latitude": 24.34448,
+      "longitude": 120.62702
+    },
+    {
+      "id": "TRA-2210",
+      "name": "Taichung Port",
+      "mode": "train",
+      "latitude": 24.30441,
+      "longitude": 120.60231
+    },
+    {
+      "id": "TRA-2220",
+      "name": "Qingshui",
+      "mode": "train",
+      "latitude": 24.26364,
+      "longitude": 120.56918
+    },
+    {
+      "id": "TRA-2230",
+      "name": "Shalu",
+      "mode": "train",
+      "latitude": 24.23702,
+      "longitude": 120.55752
+    },
+    {
+      "id": "TRA-2240",
+      "name": "Longjing",
+      "mode": "train",
+      "latitude": 24.19748,
+      "longitude": 120.54335
+    },
+    {
+      "id": "TRA-2250",
+      "name": "Dadu",
+      "mode": "train",
+      "latitude": 24.15417,
+      "longitude": 120.54249
+    },
+    {
+      "id": "TRA-2260",
+      "name": "Zhuifen",
+      "mode": "train",
+      "latitude": 24.12051,
+      "longitude": 120.57018
+    },
+    {
+      "id": "TRA-3210",
+      "name": "Tai'an",
+      "mode": "train",
+      "latitude": 24.33146,
+      "longitude": 120.74181
+    },
+    {
+      "id": "TRA-3220",
+      "name": "Houli",
+      "mode": "train",
+      "latitude": 24.30933,
+      "longitude": 120.73288
+    },
+    {
+      "id": "TRA-3230",
+      "name": "Fengyuan",
+      "mode": "train",
+      "latitude": 24.25438,
+      "longitude": 120.72374
+    },
+    {
+      "id": "TRA-3240",
+      "name": "Lilin",
+      "mode": "train",
+      "latitude": 24.23461,
+      "longitude": 120.7106
+    },
+    {
+      "id": "TRA-3250",
+      "name": "Tanzi",
+      "mode": "train",
+      "latitude": 24.21214,
+      "longitude": 120.70564
+    },
+    {
+      "id": "TRA-3260",
+      "name": "Toujiacuo",
+      "mode": "train",
+      "latitude": 24.19572,
+      "longitude": 120.70398
+    },
+    {
+      "id": "TRA-3270",
+      "name": "Songzhu",
+      "mode": "train",
+      "latitude": 24.18035,
+      "longitude": 120.70193
+    },
+    {
+      "id": "TRA-3280",
+      "name": "Taiyuan",
+      "mode": "train",
+      "latitude": 24.16449,
+      "longitude": 120.69988
+    },
+    {
+      "id": "TRA-3290",
+      "name": "Jingwu",
+      "mode": "train",
+      "latitude": 24.14887,
+      "longitude": 120.69784
+    },
+    {
+      "id": "TRA-3300",
+      "name": "Taichung",
+      "mode": "train",
+      "latitude": 24.13728,
+      "longitude": 120.68691
+    },
+    {
+      "id": "TRA-3310",
+      "name": "Wuquan",
+      "mode": "train",
+      "latitude": 24.12877,
+      "longitude": 120.66654
+    },
+    {
+      "id": "TRA-3320",
+      "name": "Daqing",
+      "mode": "train",
+      "latitude": 24.11911,
+      "longitude": 120.64795
+    },
+    {
+      "id": "TRA-3330",
+      "name": "Wuri",
+      "mode": "train",
+      "latitude": 24.10867,
+      "longitude": 120.62244
+    },
+    {
+      "id": "TRA-3340",
+      "name": "Xinwuri",
+      "mode": "train",
+      "latitude": 24.10937,
+      "longitude": 120.61421
+    },
+    {
+      "id": "TRA-3350",
+      "name": "Chenggong",
+      "mode": "train",
+      "latitude": 24.11424,
+      "longitude": 120.59021
+    },
+    {
+      "id": "MRT-G0",
+      "name": "Beitun Main Station",
+      "mode": "metro",
+      "latitude": 24.189132,
+      "longitude": 120.70864
+    },
+    {
+      "id": "MRT-G3",
+      "name": "Jiushe",
+      "mode": "metro",
+      "latitude": 24.182289,
+      "longitude": 120.707294
+    },
+    {
+      "id": "MRT-G4",
+      "name": "Songzhu",
+      "mode": "metro",
+      "latitude": 24.180807,
+      "longitude": 120.70145
+    },
+    {
+      "id": "MRT-G5",
+      "name": "Sihwei Elementary School",
+      "mode": "metro",
+      "latitude": 24.171243,
+      "longitude": 120.693295
+    },
+    {
+      "id": "MRT-G6",
+      "name": "Wenxin Chongde",
+      "mode": "metro",
+      "latitude": 24.172194,
+      "longitude": 120.684869
+    },
+    {
+      "id": "MRT-G7",
+      "name": "Wenxin Zhongqing",
+      "mode": "metro",
+      "latitude": 24.173682,
+      "longitude": 120.670599
+    },
+    {
+      "id": "MRT-G8",
+      "name": "Wenhua Senior High School",
+      "mode": "metro",
+      "latitude": 24.171416,
+      "longitude": 120.660455
+    },
+    {
+      "id": "MRT-G8A",
+      "name": "Wenxin Yinghua",
+      "mode": "metro",
+      "latitude": 24.167636,
+      "longitude": 120.653674
+    },
+    {
+      "id": "MRT-G9",
+      "name": "Taichung City Hall",
+      "mode": "metro",
+      "latitude": 24.16199,
+      "longitude": 120.649035
+    },
+    {
+      "id": "MRT-G10",
+      "name": "Shui-an Temple",
+      "mode": "metro",
+      "latitude": 24.153113,
+      "longitude": 120.646687
+    },
+    {
+      "id": "MRT-G10A",
+      "name": "Wenxin Forest Park",
+      "mode": "metro",
+      "latitude": 24.1454,
+      "longitude": 120.6466
+    },
+    {
+      "id": "MRT-G11",
+      "name": "Nantun",
+      "mode": "metro",
+      "latitude": 24.1405,
+      "longitude": 120.6466
+    },
+    {
+      "id": "MRT-G12",
+      "name": "Feng-le Park",
+      "mode": "metro",
+      "latitude": 24.132606,
+      "longitude": 120.64635
+    },
+    {
+      "id": "MRT-G13",
+      "name": "Daqing",
+      "mode": "metro",
+      "latitude": 24.1191,
+      "longitude": 120.6476
+    },
+    {
+      "id": "MRT-G14",
+      "name": "Jiuzhangli",
+      "mode": "metro",
+      "latitude": 24.1145,
+      "longitude": 120.6401
+    },
+    {
+      "id": "MRT-G15",
+      "name": "Jiude",
+      "mode": "metro",
+      "latitude": 24.111049,
+      "longitude": 120.634481
+    },
+    {
+      "id": "MRT-G17-WURI",
+      "name": "Wuri",
+      "mode": "metro",
+      "latitude": 24.1089,
+      "longitude": 120.6249
+    },
+    {
+      "id": "MRT-G17-HSR",
+      "name": "HSR Taichung Station",
+      "mode": "metro",
+      "latitude": 24.110119,
+      "longitude": 120.614053
+    }
+  ],
+  "source": {
+    "retrieved": "2026-12-02",
+    "railStations": "https://data.gov.tw/dataset/33425",
+    "metroStations": "https://data.gov.tw/dataset/144164",
+    "metroConnections": "https://data.gov.tw/dataset/144228",
+    "notes": "Static public data. The station CSV records are dated 2025-11-11 and its portal metadata was updated 2026-06-03. Segment-time records are dated 2023-07-26; their portal metadata was updated 2026-11-26."
+  }
+}

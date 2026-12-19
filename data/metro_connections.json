@@ -1,0 +1,215 @@
+{
+  "connections": [
+    {
+      "from": "MRT-G0",
+      "to": "MRT-G3",
+      "travelSeconds": 124,
+      "stopSeconds": 0
+    },
+    {
+      "from": "MRT-G3",
+      "to": "MRT-G4",
+      "travelSeconds": 80,
+      "stopSeconds": 25
+    },
+    {
+      "from": "MRT-G4",
+      "to": "MRT-G5",
+      "travelSeconds": 160,
+      "stopSeconds": 30
+    },
+    {
+      "from": "MRT-G5",
+      "to": "MRT-G6",
+      "travelSeconds": 82,
+      "stopSeconds": 25
+    },
+    {
+      "from": "MRT-G6",
+      "to": "MRT-G7",
+      "travelSeconds": 114,
+      "stopSeconds": 30
+    },
+    {
+      "from": "MRT-G7",
+      "to": "MRT-G8",
+      "travelSeconds": 92,
+      "stopSeconds": 30
+    },
+    {
+      "from": "MRT-G8",
+      "to": "MRT-G8A",
+      "travelSeconds": 79,
+      "stopSeconds": 25
+    },
+    {
+      "from": "MRT-G8A",
+      "to": "MRT-G9",
+      "travelSeconds": 78,
+      "stopSeconds": 25
+    },
+    {
+      "from": "MRT-G9",
+      "to": "MRT-G10",
+      "travelSeconds": 112,
+      "stopSeconds": 40
+    },
+    {
+      "from": "MRT-G10",
+      "to": "MRT-G10A",
+      "travelSeconds": 81,
+      "stopSeconds": 30
+    },
+    {
+      "from": "MRT-G10A",
+      "to": "MRT-G11",
+      "travelSeconds": 64,
+      "stopSeconds": 30
+    },
+    {
+      "from": "MRT-G11",
+      "to": "MRT-G12",
+      "travelSeconds": 83,
+      "stopSeconds": 25
+    },
+    {
+      "from": "MRT-G12",
+      "to": "MRT-G13",
+      "travelSeconds": 157,
+      "stopSeconds": 30
+    },
+    {
+      "from": "MRT-G13",
+      "to": "MRT-G14",
+      "travelSeconds": 86,
+      "stopSeconds": 30
+    },
+    {
+      "from": "MRT-G14",
+      "to": "MRT-G15",
+      "travelSeconds": 72,
+      "stopSeconds": 20
+    },
+    {
+      "from": "MRT-G15",
+      "to": "MRT-G17-WURI",
+      "travelSeconds": 91,
+      "stopSeconds": 25
+    },
+    {
+      "from": "MRT-G17-WURI",
+      "to": "MRT-G17-HSR",
+      "travelSeconds": 117,
+      "stopSeconds": 25
+    },
+    {
+      "from": "MRT-G17-HSR",
+      "to": "MRT-G17-WURI",
+      "travelSeconds": 109,
+      "stopSeconds": 0
+    },
+    {
+      "from": "MRT-G17-WURI",
+      "to": "MRT-G15",
+      "travelSeconds": 90,
+      "stopSeconds": 25
+    },
+    {
+      "from": "MRT-G15",
+      "to": "MRT-G14",
+      "travelSeconds": 71,
+      "stopSeconds": 25
+    },
+    {
+      "from": "MRT-G14",
+      "to": "MRT-G13",
+      "travelSeconds": 85,
+      "stopSeconds": 20
+    },
+    {
+      "from": "MRT-G13",
+      "to": "MRT-G12",
+      "travelSeconds": 155,
+      "stopSeconds": 30
+    },
+    {
+      "from": "MRT-G12",
+      "to": "MRT-G11",
+      "travelSeconds": 82,
+      "stopSeconds": 30
+    },
+    {
+      "from": "MRT-G11",
+      "to": "MRT-G10A",
+      "travelSeconds": 63,
+      "stopSeconds": 25
+    },
+    {
+      "from": "MRT-G10A",
+      "to": "MRT-G10",
+      "travelSeconds": 80,
+      "stopSeconds": 30
+    },
+    {
+      "from": "MRT-G10",
+      "to": "MRT-G9",
+      "travelSeconds": 108,
+      "stopSeconds": 30
+    },
+    {
+      "from": "MRT-G9",
+      "to": "MRT-G8A",
+      "travelSeconds": 78,
+      "stopSeconds": 40
+    },
+    {
+      "from": "MRT-G8A",
+      "to": "MRT-G8",
+      "travelSeconds": 78,
+      "stopSeconds": 25
+    },
+    {
+      "from": "MRT-G8",
+      "to": "MRT-G7",
+      "travelSeconds": 92,
+      "stopSeconds": 25
+    },
+    {
+      "from": "MRT-G7",
+      "to": "MRT-G6",
+      "travelSeconds": 111,
+      "stopSeconds": 30
+    },
+    {
+      "from": "MRT-G6",
+      "to": "MRT-G5",
+      "travelSeconds": 81,
+      "stopSeconds": 30
+    },
+    {
+      "from": "MRT-G5",
+      "to": "MRT-G4",
+      "travelSeconds": 153,
+      "stopSeconds": 25
+    },
+    {
+      "from": "MRT-G4",
+      "to": "MRT-G3",
+      "travelSeconds": 80,
+      "stopSeconds": 30
+    },
+    {
+      "from": "MRT-G3",
+      "to": "MRT-G0",
+      "travelSeconds": 127,
+      "stopSeconds": 25
+    }
+  ],
+  "source": {
+    "retrieved": "2026-12-02",
+    "railStations": "https://data.gov.tw/dataset/33425",
+    "metroStations": "https://data.gov.tw/dataset/144164",
+    "metroConnections": "https://data.gov.tw/dataset/144228",
+    "notes": "Static public data. The station CSV records are dated 2025-11-11 and its portal metadata was updated 2026-06-03. Segment-time records are dated 2023-07-26; their portal metadata was updated 2026-11-26."
+  }
+}

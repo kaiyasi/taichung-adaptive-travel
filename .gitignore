@@ -1,0 +1,19 @@
+build/
+*.zip
+CF_API_TOKEN*
+.env*
+
+# local deployment / notes
+run.sh
+compose.yaml
+Dockerfile
+Dockerfile.ssh-gateway
+.dockerignore
+sshd_config
+ssh_entrypoint.sh
+ssh_game_bridge.py
+taichung_shell.sh
+terminal_server.py
+DEPLOYMENT.md
+DEPLOYMENT-TEST-PROMPT.md
+PROJECT-MAP.md
